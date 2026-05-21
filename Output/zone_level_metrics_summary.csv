@@ -1,0 +1,3 @@
+task,level,model_name,MAE,RMSE,WMAPE
+next_day,zone,previous_week_zone_baseline,654.3444662289911,1260.8531829283531,0.10503272158079646
+next_month,zone,previous_year_zone_baseline,731.0338271271903,1284.2686928442934,0.1174005456902408

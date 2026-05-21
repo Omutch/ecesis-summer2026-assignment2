@@ -1,0 +1,10 @@
+file_name,rows,columns
+next_month_bus_forecast_COAS.parquet,24674408,7
+next_month_bus_forecast_EAST.parquet,8467052,7
+next_month_bus_forecast_FWES.parquet,19061812,7
+next_month_bus_forecast_ISOLATED.parquet,78804,7
+next_month_bus_forecast_NCEN.parquet,38508888,7
+next_month_bus_forecast_NOTH.parquet,12083280,7
+next_month_bus_forecast_SCEN.parquet,16111040,7
+next_month_bus_forecast_SOUT.parquet,15979700,7
+next_month_bus_forecast_WEST.parquet,13668116,7

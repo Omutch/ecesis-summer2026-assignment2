@@ -1,0 +1,10 @@
+file_name,rows,columns
+next_day_ml_bus_forecast_COAS_filtered.parquet,7736552,7
+next_day_ml_bus_forecast_EAST_filtered.parquet,2479888,7
+next_day_ml_bus_forecast_FWES_filtered.parquet,5326520,7
+next_day_ml_bus_forecast_ISOLATED_filtered.parquet,0,7
+next_day_ml_bus_forecast_NCEN_filtered.parquet,13525868,7
+next_day_ml_bus_forecast_NOTH_filtered.parquet,2645796,7
+next_day_ml_bus_forecast_SCEN_filtered.parquet,6549000,7
+next_day_ml_bus_forecast_SOUT_filtered.parquet,4558104,7
+next_day_ml_bus_forecast_WEST_filtered.parquet,3431676,7
