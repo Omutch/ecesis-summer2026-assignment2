@@ -80,27 +80,18 @@ Because some full forecast parquet files exceed normal GitHub file size limits, 
 ## Files Included
 
 ### Notebook
-- `notebooks/assignment2_load_prediction_pipeline.ipynb`
+- `Notebooks/assignment2_load_prediction_pipeline.ipynb`
 
 ### Report
-- `report/assignment2_summary_report.pdf`
+- `Report/assignment2_summary_report.pdf`
 
 ### Output Summaries
-- `output/zone_model_comparison_metrics.csv`
-- `output/zone_level_metrics_summary.csv`
-- `output/next_day_ml_bus_forecast_file_summary.csv`
-- `output/next_month_ml_bus_forecast_file_summary.csv`
-- `output/final_ml_forecast_file_size_check.csv`
+- `Output/zone_model_comparison_metrics.csv`
+- `Output/zone_level_metrics_summary.csv`
+- `Output/next_day_ml_bus_forecast_file_summary.csv`
+- `Output/next_month_ml_bus_forecast_file_summary.csv`
+- `Output/final_ml_forecast_file_size_check.csv`
 
 ### Sample Forecast Outputs
-- `output/sample_forecast_outputs/sample_next_day_ml_bus_forecast.csv`
-- `output/sample_forecast_outputs/sample_next_month_ml_bus_forecast.csv`
-
-## Tools Used
-- Python
-- Jupyter Notebook
-- pandas
-- NumPy
-- pyarrow
-- scikit-learn
-- Random Forest Regressor
+- `sample_forecast_outputs/sample_next_day_ml_bus_forecast.csv`
+- `sample_forecast_outputs/sample_next_month_ml_bus_forecast.csv`
